@@ -18,7 +18,7 @@
 
 **ARBET: A Unified AI Framework for Video Dataset Generation, Human Action Recognition, Character Animation, and Robotic Simulation**<br>
 *2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)*, Istanbul, Türkiye, 2–4 September 2026, pp. 1471–1481.<br>
-DOI: [10.1109/ICAIRA72375.2026.11768421](https://doi.org/10.1109/ICAIRA72375.2026.11768421) · presented at the conference (certificate of participation).
+DOI: [10.1109/ICAIRA72375.2026.11768421](https://doi.org/10.1109/ICAIRA72375.2026.11768421) · presented at the conference ([certificate of participation](docs/ICAIRA-2026-certificate.pdf)).
 
 ARBET (Action Recognition Behavior Engineering Tool) is a desktop framework that brings the whole video-AI workflow into one place: labeling videos, building datasets, extracting features, training and comparing action recognition models, and passing recognized actions on to 3D character animation and humanoid robot simulation.
 
@@ -31,6 +31,14 @@ I led the two-person HAR team (with **Mustafa Al-Muhammed Al-Kedru**). Each auth
 - **Data pipeline:** turned raw videos into model-ready tensors (frame sampling, resizing, center cropping, normalization, optical flow) and extracted transfer-learning features with ImageNet-pretrained CNNs.
 - **Training and evaluation:** trained four architectures on UCF101 and KTH, tested them and compared their accuracy.
 - **Desktop app:** built *HAR Studio*, the PySide6 application in this repository, which runs every model on a user's video.
+
+## Conference certificate
+
+The paper was presented at ICAIRA 2026 in Istanbul (2–4 September 2026). Certificate of participation signed by the General Chair, Prof. Dr. İlhami Çolak ([PDF](docs/ICAIRA-2026-certificate.pdf)):
+
+<p align="center">
+  <a href="docs/ICAIRA-2026-certificate.pdf"><img src="docs/ICAIRA-2026-certificate.jpg" alt="ICAIRA 2026 certificate of participation for the ARBET paper" width="640"></a>
+</p>
 
 ## How it works
 
@@ -96,6 +104,7 @@ This version of the app is set up for a 10-class UCF101 subset and the 6-class K
 | `main.py` | HAR Studio desktop application (GUI, preprocessing, inference for all four models) |
 | `check_setup.py` | Checks which datasets and trained models are present |
 | `requirements.txt` | Python dependencies |
+| `docs/` | ICAIRA 2026 certificate of participation (PDF and preview image) |
 
 **Not included**, following the research group's sharing policy: training scripts, trained model weights and the datasets.
 UCF101 and KTH are public and can be downloaded from their official websites.
