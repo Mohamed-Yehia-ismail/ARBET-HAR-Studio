@@ -1,0 +1,6 @@
+tensorflow>=2.16
+keras>=3.0
+opencv-python>=4.8
+numpy>=1.26
+pandas>=2.0
+PySide6>=6.6
