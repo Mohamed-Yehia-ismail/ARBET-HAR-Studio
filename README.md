@@ -16,8 +16,8 @@
 
 ## Paper
 
-**ARBET: A Unified AI Framework for Video Dataset Generation, Human Action Recognition, Character Animation, and Robotic Simulation**
-*2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)*, Istanbul, Türkiye, 2–4 September 2026, pp. 1471–1481.
+**ARBET: A Unified AI Framework for Video Dataset Generation, Human Action Recognition, Character Animation, and Robotic Simulation**<br>
+*2026 International Conference on Artificial Intelligence Research and Application (ICAIRA)*, Istanbul, Türkiye, 2–4 September 2026, pp. 1471–1481.<br>
 DOI: [10.1109/ICAIRA72375.2026.11768421](https://doi.org/10.1109/ICAIRA72375.2026.11768421) · presented at the conference (certificate of participation).
 
 ARBET (Action Recognition Behavior Engineering Tool) is a desktop framework that brings the whole video-AI workflow into one place: labeling videos, building datasets, extracting features, training and comparing action recognition models, and passing recognized actions on to 3D character animation and humanoid robot simulation.
@@ -71,7 +71,7 @@ Published results (accuracy, from the paper):
 | CNN-GRU + InceptionV3 | UCF101 subset | 5 | 52.68% |
 | Two-Stream 3D CNN | KTH | 6 | 83.33% |
 
-UCF101 classes used: CricketShot, PlayingCello, Punch, ShavingBeard, TennisSwing (about 594 training and 224 test videos, 70/30 split).
+UCF101 classes used: CricketShot, PlayingCello, Punch, ShavingBeard, TennisSwing (about 594 training and 224 test videos, 70/30 split).<br>
 KTH classes: boxing, hand clapping, hand waving, jogging, running, walking.
 
 **Why the Transformer wins:** self-attention lets every frame look at every other frame directly, so long-range motion patterns are captured in one step. The GRU and LSTM models read frames one by one, and information from early frames fades before the final prediction; the small training set also limited them. On KTH, adding optical flow gave the Two-Stream model motion information that plain frames do not show.
